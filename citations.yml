@@ -2,38 +2,38 @@ metadata:
   scholar_user_id: EchdyZEAAAAJ
   author_name: Vincent Tao Hu
   source_url: https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en
-  last_updated: '2026-11-20'
-  fetched_at: '2026-11-20T09:41:03+00:00'
+  last_updated: '2026-11-29'
+  fetched_at: '2026-11-29T16:46:33+00:00'
   publication_count: 44
 summary:
-  total_citations: 1810
+  total_citations: 1847
   h_index: 18
   i10_index: 25
 papers:
   EchdyZEAAAAJ:r0BpntZqJG4C:
     title: 'ZigMa: A DiT-style Zigzag Mamba Diffusion Model'
     year: '2024'
-    citations: 292
+    citations: 296
   EchdyZEAAAAJ:Zph67rFs4hoC:
     title: 'Pointmixup: Augmentation for point clouds'
     year: '2020'
-    citations: 277
+    citations: 278
   EchdyZEAAAAJ:ns9cj8rnVeAC:
     title: 'DepthFM: Fast Generative Monocular Depth Estimation with Flow Matching'
     year: '2025'
-    citations: 208
+    citations: 212
   EchdyZEAAAAJ:Se3iqnhoufwC:
     title: Attention-based multi-context guiding for few-shot semantic segmentation
     year: '2019'
-    citations: 187
+    citations: 188
   EchdyZEAAAAJ:TFP_iSt0sucC:
     title: 'Diffusion Models and Representation Learning: A Survey'
     year: '2026'
-    citations: 107
+    citations: 114
   EchdyZEAAAAJ:R3hNpaxXUhUC:
     title: Self-guided diffusion models
     year: '2023'
-    citations: 65
+    citations: 66
   EchdyZEAAAAJ:MXK_kJrjxJIC:
     title: Localizing the Common Action Among a Few Videos
     year: '2020'
@@ -46,6 +46,11 @@ papers:
     title: 'Silco: Show a few images, localize the common object'
     year: '2019'
     citations: 59
+  EchdyZEAAAAJ:RYcK_YlVTxYC:
+    title: Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning
+      of Reasoning Models?
+    year: '2026'
+    citations: 58
   EchdyZEAAAAJ:mVmsd5A6BfQC:
     title: Latent space editing in transformer-based flow matching
     year: '2023'
@@ -54,41 +59,36 @@ papers:
     title: Boosting latent diffusion with flow matching
     year: '2024'
     citations: 54
-  EchdyZEAAAAJ:RYcK_YlVTxYC:
-    title: Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning
-      of Reasoning Models?
-    year: '2026'
-    citations: 51
   EchdyZEAAAAJ:iH-uZ7U-co4C:
     title: Continuous, Subject-Specific Attribute Control in T2I Models by Identifying
       Semantic Directions
     year: '2025'
-    citations: 49
+    citations: 53
   EchdyZEAAAAJ:e5wmG9Sq2KIC:
     title: Flow Matching for Conditional Text Generation in a Few Sampling Steps
     year: '2024'
-    citations: 48
+    citations: 49
   EchdyZEAAAAJ:M3ejUd6NZC8C:
     title: Accelerating Convolutional Neural Networks with Dynamic Channel Pruning.
     year: '2019'
     citations: 36
+  EchdyZEAAAAJ:hMod-77fHWUC:
+    title: 'TREAD: Token Routing for Efficient Architecture-agnostic Diffusion Training'
+    year: '2025'
+    citations: 20
   EchdyZEAAAAJ:maZDTaKrznsC:
     title: Distillation of Diffusion Features for Semantic Correspondence
     year: '2024'
-    citations: 19
+    citations: 20
   EchdyZEAAAAJ:ULOm3_A8WrAC:
     title: Self-supervised Video Representation Learning with Cross-Stream Prototypical
       Contrasting
     year: '2021'
     citations: 19
-  EchdyZEAAAAJ:hMod-77fHWUC:
-    title: 'TREAD: Token Routing for Efficient Architecture-agnostic Diffusion Training'
-    year: '2025'
-    citations: 18
   EchdyZEAAAAJ:TQgYirikUcIC:
     title: Training Class-Imbalanced Diffusion Model Via Overlap Optimization
     year: '2024'
-    citations: 17
+    citations: 18
   EchdyZEAAAAJ:bEWYMUwI8FkC:
     title: 'ScribbleGen: Generative Data Augmentation Improves Scribble-supervised
       Semantic Segmentation'
@@ -107,14 +107,14 @@ papers:
     title: 'MaskFlow: Discrete Flows For Flexible and Efficient Long Video Generation'
     year: '2025'
     citations: 12
+  EchdyZEAAAAJ:NMxIlDl6LWMC:
+    title: Does VLM Classification Benefit from LLM Description Semantics?
+    year: '2024'
+    citations: 12
   EchdyZEAAAAJ:qUcmZB5y_30C:
     title: Guided Diffusion from Self-Supervised Diffusion Features
     year: '2023'
     citations: 12
-  EchdyZEAAAAJ:NMxIlDl6LWMC:
-    title: Does VLM Classification Benefit from LLM Description Semantics?
-    year: '2024'
-    citations: 11
   EchdyZEAAAAJ:J_g5lzvAfSwC:
     title: 'ActAlign: Zero-Shot Fine-Grained Video Classification via Language-Guided
       Sequence Alignment'
@@ -141,20 +141,20 @@ papers:
     title: 'From State to Action: OODA-Tool for Reliable Multi-Turn Tool Use'
     year: '2026'
     citations: 3
+  EchdyZEAAAAJ:ZHo1McVdvXMC:
+    title: Training-Free Hidden-State Refinement for Flow-Matching Image Generators
+    year: '2026'
+    citations: 2
+  EchdyZEAAAAJ:HoB7MX3m0LUC:
+    title: Guiding Token-Sparse Diffusion Models
+    year: '2026'
+    citations: 2
   EchdyZEAAAAJ:lSLTfruPkqcC:
     title: 'Purrception: Variational Flow Matching for Vector-Quantized Image Generation'
     year: '2026'
     citations: 2
   EchdyZEAAAAJ:3s1wT3WcHBgC:
     title: 'GramLoop: Training-Free Gram-Gated Replay for Robust Dense Prediction'
-    year: '2026'
-    citations: 1
-  EchdyZEAAAAJ:ZHo1McVdvXMC:
-    title: Training-Free Hidden-State Refinement for Flow-Matching Image Generators
-    year: '2026'
-    citations: 1
-  EchdyZEAAAAJ:HoB7MX3m0LUC:
-    title: Guiding Token-Sparse Diffusion Models
     year: '2026'
     citations: 1
   EchdyZEAAAAJ:SeFeTyx0c_EC:
