@@ -2,11 +2,11 @@ metadata:
   scholar_user_id: EchdyZEAAAAJ
   author_name: Vincent Tao Hu
   source_url: https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en
-  last_updated: '2026-11-29'
-  fetched_at: '2026-11-29T16:46:33+00:00'
+  last_updated: '2026-12-03'
+  fetched_at: '2026-12-03T09:54:38+00:00'
   publication_count: 44
 summary:
-  total_citations: 1847
+  total_citations: 1846
   h_index: 18
   i10_index: 25
 papers:
@@ -55,14 +55,14 @@ papers:
     title: Latent space editing in transformer-based flow matching
     year: '2023'
     citations: 56
-  EchdyZEAAAAJ:BqipwSGYUEgC:
-    title: Boosting latent diffusion with flow matching
-    year: '2024'
-    citations: 54
   EchdyZEAAAAJ:iH-uZ7U-co4C:
     title: Continuous, Subject-Specific Attribute Control in T2I Models by Identifying
       Semantic Directions
     year: '2025'
+    citations: 53
+  EchdyZEAAAAJ:BqipwSGYUEgC:
+    title: Boosting latent diffusion with flow matching
+    year: '2024'
     citations: 53
   EchdyZEAAAAJ:e5wmG9Sq2KIC:
     title: Flow Matching for Conditional Text Generation in a Few Sampling Steps

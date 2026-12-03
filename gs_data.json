@@ -9,16 +9,16 @@
   "scholar_id": "EchdyZEAAAAJ",
   "source": "AUTHOR_PROFILE_PAGE",
   "name": "Vincent Tao Hu",
-  "citedby": 1847,
+  "citedby": 1846,
   "hindex": 18,
   "i10index": 25,
-  "updated": "2026-11-29T16:46:33+00:00",
+  "updated": "2026-12-03T09:54:38+00:00",
   "metadata": {
     "scholar_user_id": "EchdyZEAAAAJ",
     "author_name": "Vincent Tao Hu",
     "source_url": "https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en",
-    "last_updated": "2026-11-29",
-    "fetched_at": "2026-11-29T16:46:33+00:00",
+    "last_updated": "2026-12-03",
+    "fetched_at": "2026-12-03T09:54:38+00:00",
     "publication_count": 44
   },
   "publications": {
@@ -189,22 +189,6 @@
         "3517249800694406680"
       ]
     },
-    "EchdyZEAAAAJ:BqipwSGYUEgC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Boosting latent diffusion with flow matching",
-        "pub_year": "2024"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:BqipwSGYUEgC",
-      "num_citations": 54,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8844255090197822867,16464663438259035368",
-      "cites_id": [
-        "8844255090197822867",
-        "16464663438259035368"
-      ]
-    },
     "EchdyZEAAAAJ:iH-uZ7U-co4C": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -218,6 +202,22 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6218194303479165468",
       "cites_id": [
         "6218194303479165468"
+      ]
+    },
+    "EchdyZEAAAAJ:BqipwSGYUEgC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Boosting latent diffusion with flow matching",
+        "pub_year": "2024"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:BqipwSGYUEgC",
+      "num_citations": 53,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8844255090197822867,16464663438259035368",
+      "cites_id": [
+        "8844255090197822867",
+        "16464663438259035368"
       ]
     },
     "EchdyZEAAAAJ:e5wmG9Sq2KIC": {
@@ -651,7 +651,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1791,
+  "citedby5y": 1790,
   "hindex5y": 18,
   "i10index5y": 24,
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=EchdyZEAAAAJ&citpid=10",
@@ -669,7 +669,7 @@
     "2022": 110,
     "2023": 141,
     "2024": 239,
-    "2025": 533,
+    "2025": 532,
     "2026": 671
   }
 }
