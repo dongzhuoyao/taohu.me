@@ -2,26 +2,26 @@ metadata:
   scholar_user_id: EchdyZEAAAAJ
   author_name: Vincent Tao Hu
   source_url: https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en
-  last_updated: '2026-12-03'
-  fetched_at: '2026-12-03T09:54:38+00:00'
+  last_updated: '2026-12-05'
+  fetched_at: '2026-12-05T16:52:17+00:00'
   publication_count: 44
 summary:
-  total_citations: 1846
-  h_index: 18
-  i10_index: 25
+  total_citations: 1865
+  h_index: 19
+  i10_index: 26
 papers:
   EchdyZEAAAAJ:r0BpntZqJG4C:
     title: 'ZigMa: A DiT-style Zigzag Mamba Diffusion Model'
     year: '2024'
-    citations: 296
+    citations: 297
   EchdyZEAAAAJ:Zph67rFs4hoC:
     title: 'Pointmixup: Augmentation for point clouds'
     year: '2020'
-    citations: 278
+    citations: 280
   EchdyZEAAAAJ:ns9cj8rnVeAC:
     title: 'DepthFM: Fast Generative Monocular Depth Estimation with Flow Matching'
     year: '2025'
-    citations: 212
+    citations: 213
   EchdyZEAAAAJ:Se3iqnhoufwC:
     title: Attention-based multi-context guiding for few-shot semantic segmentation
     year: '2019'
@@ -29,11 +29,11 @@ papers:
   EchdyZEAAAAJ:TFP_iSt0sucC:
     title: 'Diffusion Models and Representation Learning: A Survey'
     year: '2026'
-    citations: 114
+    citations: 115
   EchdyZEAAAAJ:R3hNpaxXUhUC:
     title: Self-guided diffusion models
     year: '2023'
-    citations: 66
+    citations: 67
   EchdyZEAAAAJ:MXK_kJrjxJIC:
     title: Localizing the Common Action Among a Few Videos
     year: '2020'
@@ -41,25 +41,25 @@ papers:
   EchdyZEAAAAJ:-f6ydRqryjwC:
     title: Motion Flow Matching for Human Motion Synthesis and Editing
     year: '2023'
-    citations: 63
-  EchdyZEAAAAJ:YOwf2qJgpHMC:
-    title: 'Silco: Show a few images, localize the common object'
-    year: '2019'
-    citations: 59
+    citations: 64
   EchdyZEAAAAJ:RYcK_YlVTxYC:
     title: Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning
       of Reasoning Models?
     year: '2026'
-    citations: 58
+    citations: 59
+  EchdyZEAAAAJ:YOwf2qJgpHMC:
+    title: 'Silco: Show a few images, localize the common object'
+    year: '2019'
+    citations: 59
   EchdyZEAAAAJ:mVmsd5A6BfQC:
     title: Latent space editing in transformer-based flow matching
     year: '2023'
-    citations: 56
+    citations: 57
   EchdyZEAAAAJ:iH-uZ7U-co4C:
     title: Continuous, Subject-Specific Attribute Control in T2I Models by Identifying
       Semantic Directions
     year: '2025'
-    citations: 53
+    citations: 54
   EchdyZEAAAAJ:BqipwSGYUEgC:
     title: Boosting latent diffusion with flow matching
     year: '2024'
@@ -67,7 +67,7 @@ papers:
   EchdyZEAAAAJ:e5wmG9Sq2KIC:
     title: Flow Matching for Conditional Text Generation in a Few Sampling Steps
     year: '2024'
-    citations: 49
+    citations: 50
   EchdyZEAAAAJ:M3ejUd6NZC8C:
     title: Accelerating Convolutional Neural Networks with Dynamic Channel Pruning.
     year: '2019'
@@ -75,20 +75,20 @@ papers:
   EchdyZEAAAAJ:hMod-77fHWUC:
     title: 'TREAD: Token Routing for Efficient Architecture-agnostic Diffusion Training'
     year: '2025'
-    citations: 20
+    citations: 21
   EchdyZEAAAAJ:maZDTaKrznsC:
     title: Distillation of Diffusion Features for Semantic Correspondence
     year: '2024'
     citations: 20
+  EchdyZEAAAAJ:TQgYirikUcIC:
+    title: Training Class-Imbalanced Diffusion Model Via Overlap Optimization
+    year: '2024'
+    citations: 19
   EchdyZEAAAAJ:ULOm3_A8WrAC:
     title: Self-supervised Video Representation Learning with Cross-Stream Prototypical
       Contrasting
     year: '2021'
     citations: 19
-  EchdyZEAAAAJ:TQgYirikUcIC:
-    title: Training Class-Imbalanced Diffusion Model Via Overlap Optimization
-    year: '2024'
-    citations: 18
   EchdyZEAAAAJ:bEWYMUwI8FkC:
     title: 'ScribbleGen: Generative Data Augmentation Improves Scribble-supervised
       Semantic Segmentation'
@@ -119,7 +119,7 @@ papers:
     title: 'ActAlign: Zero-Shot Fine-Grained Video Classification via Language-Guided
       Sequence Alignment'
     year: '2025'
-    citations: 9
+    citations: 10
   EchdyZEAAAAJ:M3NEmzRMIkIC:
     title: Scaling Image Tokenizers with Grouped Spherical Quantization
     year: '2024'
@@ -128,6 +128,14 @@ papers:
     title: Interactivity Proposals for Surveillance Videos
     year: '2020'
     citations: 7
+  EchdyZEAAAAJ:pqnbT2bcN3wC:
+    title: 'From State to Action: OODA-Tool for Reliable Multi-Turn Tool Use'
+    year: '2026'
+    citations: 4
+  EchdyZEAAAAJ:HoB7MX3m0LUC:
+    title: Guiding Token-Sparse Diffusion Models
+    year: '2026'
+    citations: 4
   EchdyZEAAAAJ:ufrVoPGSRksC:
     title: 'Dense In Dense: Training Segmentation from Scratch'
     year: '2019'
@@ -137,26 +145,18 @@ papers:
       Schrödinger Bridge'
     year: ''
     citations: 4
-  EchdyZEAAAAJ:pqnbT2bcN3wC:
-    title: 'From State to Action: OODA-Tool for Reliable Multi-Turn Tool Use'
-    year: '2026'
-    citations: 3
   EchdyZEAAAAJ:ZHo1McVdvXMC:
     title: Training-Free Hidden-State Refinement for Flow-Matching Image Generators
     year: '2026'
-    citations: 2
-  EchdyZEAAAAJ:HoB7MX3m0LUC:
-    title: Guiding Token-Sparse Diffusion Models
+    citations: 3
+  EchdyZEAAAAJ:3s1wT3WcHBgC:
+    title: 'GramLoop: Training-Free Gram-Gated Replay for Robust Dense Prediction'
     year: '2026'
     citations: 2
   EchdyZEAAAAJ:lSLTfruPkqcC:
     title: 'Purrception: Variational Flow Matching for Vector-Quantized Image Generation'
     year: '2026'
     citations: 2
-  EchdyZEAAAAJ:3s1wT3WcHBgC:
-    title: 'GramLoop: Training-Free Gram-Gated Replay for Robust Dense Prediction'
-    year: '2026'
-    citations: 1
   EchdyZEAAAAJ:SeFeTyx0c_EC:
     title: Diversifying Similar Subjects for Text-to-Image Synthesis with Self-Cross
       Diffusion Guidance and Reward

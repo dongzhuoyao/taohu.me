@@ -9,16 +9,16 @@
   "scholar_id": "EchdyZEAAAAJ",
   "source": "AUTHOR_PROFILE_PAGE",
   "name": "Vincent Tao Hu",
-  "citedby": 1846,
-  "hindex": 18,
-  "i10index": 25,
-  "updated": "2026-12-03T09:54:38+00:00",
+  "citedby": 1865,
+  "hindex": 19,
+  "i10index": 26,
+  "updated": "2026-12-05T16:52:17+00:00",
   "metadata": {
     "scholar_user_id": "EchdyZEAAAAJ",
     "author_name": "Vincent Tao Hu",
     "source_url": "https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en",
-    "last_updated": "2026-12-03",
-    "fetched_at": "2026-12-03T09:54:38+00:00",
+    "last_updated": "2026-12-05",
+    "fetched_at": "2026-12-05T16:52:17+00:00",
     "publication_count": 44
   },
   "publications": {
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:r0BpntZqJG4C",
-      "num_citations": 296,
+      "num_citations": 297,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9054506729148885957",
       "cites_id": [
         "9054506729148885957"
@@ -46,7 +46,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:Zph67rFs4hoC",
-      "num_citations": 278,
+      "num_citations": 280,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16304425416174390270,2644031823775158055",
       "cites_id": [
         "16304425416174390270",
@@ -62,7 +62,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:ns9cj8rnVeAC",
-      "num_citations": 212,
+      "num_citations": 213,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12856849555261662094",
       "cites_id": [
         "12856849555261662094"
@@ -92,7 +92,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:TFP_iSt0sucC",
-      "num_citations": 114,
+      "num_citations": 115,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6704818531139188408",
       "cites_id": [
         "6704818531139188408"
@@ -107,7 +107,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:R3hNpaxXUhUC",
-      "num_citations": 66,
+      "num_citations": 67,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10707988697092359063",
       "cites_id": [
         "10707988697092359063"
@@ -137,11 +137,26 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:-f6ydRqryjwC",
-      "num_citations": 63,
+      "num_citations": 64,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13855327929026640841,14307390950258312127",
       "cites_id": [
         "13855327929026640841",
         "14307390950258312127"
+      ]
+    },
+    "EchdyZEAAAAJ:RYcK_YlVTxYC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning of Reasoning Models?",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:RYcK_YlVTxYC",
+      "num_citations": 59,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6960010864368524726",
+      "cites_id": [
+        "6960010864368524726"
       ]
     },
     "EchdyZEAAAAJ:YOwf2qJgpHMC": {
@@ -159,21 +174,6 @@
         "9494188048660944440"
       ]
     },
-    "EchdyZEAAAAJ:RYcK_YlVTxYC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning of Reasoning Models?",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:RYcK_YlVTxYC",
-      "num_citations": 58,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6960010864368524726",
-      "cites_id": [
-        "6960010864368524726"
-      ]
-    },
     "EchdyZEAAAAJ:mVmsd5A6BfQC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -183,7 +183,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:mVmsd5A6BfQC",
-      "num_citations": 56,
+      "num_citations": 57,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3517249800694406680",
       "cites_id": [
         "3517249800694406680"
@@ -198,7 +198,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:iH-uZ7U-co4C",
-      "num_citations": 53,
+      "num_citations": 54,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6218194303479165468",
       "cites_id": [
         "6218194303479165468"
@@ -229,7 +229,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:e5wmG9Sq2KIC",
-      "num_citations": 49,
+      "num_citations": 50,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15522119205512040101",
       "cites_id": [
         "15522119205512040101"
@@ -259,7 +259,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:hMod-77fHWUC",
-      "num_citations": 20,
+      "num_citations": 21,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7597261566722056469",
       "cites_id": [
         "7597261566722056469"
@@ -280,6 +280,21 @@
         "14964929940289486014"
       ]
     },
+    "EchdyZEAAAAJ:TQgYirikUcIC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Training Class-Imbalanced Diffusion Model Via Overlap Optimization",
+        "pub_year": "2024"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:TQgYirikUcIC",
+      "num_citations": 19,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12805387733955800490",
+      "cites_id": [
+        "12805387733955800490"
+      ]
+    },
     "EchdyZEAAAAJ:ULOm3_A8WrAC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -293,21 +308,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11854837664385178026",
       "cites_id": [
         "11854837664385178026"
-      ]
-    },
-    "EchdyZEAAAAJ:TQgYirikUcIC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Training Class-Imbalanced Diffusion Model Via Overlap Optimization",
-        "pub_year": "2024"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:TQgYirikUcIC",
-      "num_citations": 18,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12805387733955800490",
-      "cites_id": [
-        "12805387733955800490"
       ]
     },
     "EchdyZEAAAAJ:bEWYMUwI8FkC": {
@@ -409,7 +409,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:J_g5lzvAfSwC",
-      "num_citations": 9,
+      "num_citations": 10,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9530351325746809749",
       "cites_id": [
         "9530351325746809749"
@@ -445,6 +445,36 @@
         "2852591380281994831"
       ]
     },
+    "EchdyZEAAAAJ:pqnbT2bcN3wC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "From State to Action: OODA-Tool for Reliable Multi-Turn Tool Use",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:pqnbT2bcN3wC",
+      "num_citations": 4,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2017500604692770906",
+      "cites_id": [
+        "2017500604692770906"
+      ]
+    },
+    "EchdyZEAAAAJ:HoB7MX3m0LUC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Guiding Token-Sparse Diffusion Models",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:HoB7MX3m0LUC",
+      "num_citations": 4,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=381054821371696528",
+      "cites_id": [
+        "381054821371696528"
+      ]
+    },
     "EchdyZEAAAAJ:ufrVoPGSRksC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -476,21 +506,6 @@
         "12367848693659232602"
       ]
     },
-    "EchdyZEAAAAJ:pqnbT2bcN3wC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "From State to Action: OODA-Tool for Reliable Multi-Turn Tool Use",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:pqnbT2bcN3wC",
-      "num_citations": 3,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2017500604692770906",
-      "cites_id": [
-        "2017500604692770906"
-      ]
-    },
     "EchdyZEAAAAJ:ZHo1McVdvXMC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -500,25 +515,25 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:ZHo1McVdvXMC",
-      "num_citations": 2,
+      "num_citations": 3,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5187347977545684964",
       "cites_id": [
         "5187347977545684964"
       ]
     },
-    "EchdyZEAAAAJ:HoB7MX3m0LUC": {
+    "EchdyZEAAAAJ:3s1wT3WcHBgC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
       "bib": {
-        "title": "Guiding Token-Sparse Diffusion Models",
+        "title": "GramLoop: Training-Free Gram-Gated Replay for Robust Dense Prediction",
         "pub_year": "2026"
       },
       "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:HoB7MX3m0LUC",
+      "author_pub_id": "EchdyZEAAAAJ:3s1wT3WcHBgC",
       "num_citations": 2,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=381054821371696528",
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10020257158670740661",
       "cites_id": [
-        "381054821371696528"
+        "10020257158670740661"
       ]
     },
     "EchdyZEAAAAJ:lSLTfruPkqcC": {
@@ -534,21 +549,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2047553457603638123",
       "cites_id": [
         "2047553457603638123"
-      ]
-    },
-    "EchdyZEAAAAJ:3s1wT3WcHBgC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "GramLoop: Training-Free Gram-Gated Replay for Robust Dense Prediction",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:3s1wT3WcHBgC",
-      "num_citations": 1,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10020257158670740661",
-      "cites_id": [
-        "10020257158670740661"
       ]
     },
     "EchdyZEAAAAJ:SeFeTyx0c_EC": {
@@ -651,9 +651,9 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1790,
-  "hindex5y": 18,
-  "i10index5y": 24,
+  "citedby5y": 1809,
+  "hindex5y": 19,
+  "i10index5y": 25,
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=EchdyZEAAAAJ&citpid=10",
   "affiliation": "Professor HUST,CN, Previously LMU | University of Amsterdam | PKU",
   "interests": [
@@ -669,7 +669,7 @@
     "2022": 110,
     "2023": 141,
     "2024": 239,
-    "2025": 532,
-    "2026": 671
+    "2025": 534,
+    "2026": 688
   }
 }
