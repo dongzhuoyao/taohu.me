@@ -9,17 +9,17 @@
   "scholar_id": "EchdyZEAAAAJ",
   "source": "AUTHOR_PROFILE_PAGE",
   "name": "Vincent Tao Hu",
-  "citedby": 1865,
+  "citedby": 1866,
   "hindex": 19,
   "i10index": 26,
-  "updated": "2026-12-05T16:52:17+00:00",
+  "updated": "2026-12-11T01:13:11+00:00",
   "metadata": {
     "scholar_user_id": "EchdyZEAAAAJ",
     "author_name": "Vincent Tao Hu",
     "source_url": "https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en",
-    "last_updated": "2026-12-05",
-    "fetched_at": "2026-12-05T16:52:17+00:00",
-    "publication_count": 44
+    "last_updated": "2026-12-11",
+    "fetched_at": "2026-12-11T01:13:11+00:00",
+    "publication_count": 47
   },
   "publications": {
     "EchdyZEAAAAJ:r0BpntZqJG4C": {
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:r0BpntZqJG4C",
-      "num_citations": 297,
+      "num_citations": 299,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9054506729148885957",
       "cites_id": [
         "9054506729148885957"
@@ -46,7 +46,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:Zph67rFs4hoC",
-      "num_citations": 280,
+      "num_citations": 279,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16304425416174390270,2644031823775158055",
       "cites_id": [
         "16304425416174390270",
@@ -62,7 +62,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:ns9cj8rnVeAC",
-      "num_citations": 213,
+      "num_citations": 212,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12856849555261662094",
       "cites_id": [
         "12856849555261662094"
@@ -92,7 +92,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:TFP_iSt0sucC",
-      "num_citations": 115,
+      "num_citations": 117,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6704818531139188408",
       "cites_id": [
         "6704818531139188408"
@@ -153,7 +153,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:RYcK_YlVTxYC",
-      "num_citations": 59,
+      "num_citations": 60,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6960010864368524726",
       "cites_id": [
         "6960010864368524726"
@@ -319,7 +319,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:bEWYMUwI8FkC",
-      "num_citations": 17,
+      "num_citations": 16,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11448166131170943039",
       "cites_id": [
         "11448166131170943039"
@@ -545,11 +545,44 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:lSLTfruPkqcC",
-      "num_citations": 2,
+      "num_citations": 1,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2047553457603638123",
       "cites_id": [
         "2047553457603638123"
       ]
+    },
+    "EchdyZEAAAAJ:fPk4N6BV_jEC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "AutoCache: Agent-Designed Caching for Image and Video Generation",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:fPk4N6BV_jEC",
+      "num_citations": 0
+    },
+    "EchdyZEAAAAJ:u_35RYKgDlwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:u_35RYKgDlwC",
+      "num_citations": 0
+    },
+    "EchdyZEAAAAJ:zA6iFVUQeVQC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Evolving Loop Programs: Discovering How Frozen Transformers Should Loop",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:zA6iFVUQeVQC",
+      "num_citations": 0
     },
     "EchdyZEAAAAJ:SeFeTyx0c_EC": {
       "container_type": "Publication",
@@ -651,7 +684,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1809,
+  "citedby5y": 1810,
   "hindex5y": 19,
   "i10index5y": 25,
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=EchdyZEAAAAJ&citpid=10",
@@ -668,8 +701,8 @@
     "2021": 90,
     "2022": 110,
     "2023": 141,
-    "2024": 239,
-    "2025": 534,
-    "2026": 688
+    "2024": 241,
+    "2025": 538,
+    "2026": 683
   }
 }

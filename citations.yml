@@ -2,26 +2,26 @@ metadata:
   scholar_user_id: EchdyZEAAAAJ
   author_name: Vincent Tao Hu
   source_url: https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en
-  last_updated: '2026-12-05'
-  fetched_at: '2026-12-05T16:52:17+00:00'
-  publication_count: 44
+  last_updated: '2026-12-11'
+  fetched_at: '2026-12-11T01:13:11+00:00'
+  publication_count: 47
 summary:
-  total_citations: 1865
+  total_citations: 1866
   h_index: 19
   i10_index: 26
 papers:
   EchdyZEAAAAJ:r0BpntZqJG4C:
     title: 'ZigMa: A DiT-style Zigzag Mamba Diffusion Model'
     year: '2024'
-    citations: 297
+    citations: 299
   EchdyZEAAAAJ:Zph67rFs4hoC:
     title: 'Pointmixup: Augmentation for point clouds'
     year: '2020'
-    citations: 280
+    citations: 279
   EchdyZEAAAAJ:ns9cj8rnVeAC:
     title: 'DepthFM: Fast Generative Monocular Depth Estimation with Flow Matching'
     year: '2025'
-    citations: 213
+    citations: 212
   EchdyZEAAAAJ:Se3iqnhoufwC:
     title: Attention-based multi-context guiding for few-shot semantic segmentation
     year: '2019'
@@ -29,7 +29,7 @@ papers:
   EchdyZEAAAAJ:TFP_iSt0sucC:
     title: 'Diffusion Models and Representation Learning: A Survey'
     year: '2026'
-    citations: 115
+    citations: 117
   EchdyZEAAAAJ:R3hNpaxXUhUC:
     title: Self-guided diffusion models
     year: '2023'
@@ -46,7 +46,7 @@ papers:
     title: Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning
       of Reasoning Models?
     year: '2026'
-    citations: 59
+    citations: 60
   EchdyZEAAAAJ:YOwf2qJgpHMC:
     title: 'Silco: Show a few images, localize the common object'
     year: '2019'
@@ -93,7 +93,7 @@ papers:
     title: 'ScribbleGen: Generative Data Augmentation Improves Scribble-supervised
       Semantic Segmentation'
     year: ''
-    citations: 17
+    citations: 16
   EchdyZEAAAAJ:k_IJM867U9cC:
     title: 'Retinex-Diffusion: On Controlling Illumination Conditions in Diffusion
       Models via Retinex Theory'
@@ -156,7 +156,20 @@ papers:
   EchdyZEAAAAJ:lSLTfruPkqcC:
     title: 'Purrception: Variational Flow Matching for Vector-Quantized Image Generation'
     year: '2026'
-    citations: 2
+    citations: 1
+  EchdyZEAAAAJ:fPk4N6BV_jEC:
+    title: 'AutoCache: Agent-Designed Caching for Image and Video Generation'
+    year: '2026'
+    citations: 0
+  EchdyZEAAAAJ:u_35RYKgDlwC:
+    title: 'ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive
+      Video Generation'
+    year: '2026'
+    citations: 0
+  EchdyZEAAAAJ:zA6iFVUQeVQC:
+    title: 'Evolving Loop Programs: Discovering How Frozen Transformers Should Loop'
+    year: '2026'
+    citations: 0
   EchdyZEAAAAJ:SeFeTyx0c_EC:
     title: Diversifying Similar Subjects for Text-to-Image Synthesis with Self-Cross
       Diffusion Guidance and Reward
