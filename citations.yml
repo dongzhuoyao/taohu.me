@@ -2,26 +2,26 @@ metadata:
   scholar_user_id: EchdyZEAAAAJ
   author_name: Vincent Tao Hu
   source_url: https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en
-  last_updated: '2026-12-11'
-  fetched_at: '2026-12-11T01:13:11+00:00'
+  last_updated: '2026-12-18'
+  fetched_at: '2026-12-18T14:45:12+00:00'
   publication_count: 47
 summary:
-  total_citations: 1866
+  total_citations: 1897
   h_index: 19
   i10_index: 26
 papers:
   EchdyZEAAAAJ:r0BpntZqJG4C:
     title: 'ZigMa: A DiT-style Zigzag Mamba Diffusion Model'
     year: '2024'
-    citations: 299
+    citations: 306
   EchdyZEAAAAJ:Zph67rFs4hoC:
     title: 'Pointmixup: Augmentation for point clouds'
     year: '2020'
-    citations: 279
+    citations: 283
   EchdyZEAAAAJ:ns9cj8rnVeAC:
     title: 'DepthFM: Fast Generative Monocular Depth Estimation with Flow Matching'
     year: '2025'
-    citations: 212
+    citations: 217
   EchdyZEAAAAJ:Se3iqnhoufwC:
     title: Attention-based multi-context guiding for few-shot semantic segmentation
     year: '2019'
@@ -29,24 +29,24 @@ papers:
   EchdyZEAAAAJ:TFP_iSt0sucC:
     title: 'Diffusion Models and Representation Learning: A Survey'
     year: '2026'
-    citations: 117
+    citations: 118
   EchdyZEAAAAJ:R3hNpaxXUhUC:
     title: Self-guided diffusion models
     year: '2023'
-    citations: 67
+    citations: 68
+  EchdyZEAAAAJ:-f6ydRqryjwC:
+    title: Motion Flow Matching for Human Motion Synthesis and Editing
+    year: '2023'
+    citations: 66
   EchdyZEAAAAJ:MXK_kJrjxJIC:
     title: Localizing the Common Action Among a Few Videos
     year: '2020'
     citations: 65
-  EchdyZEAAAAJ:-f6ydRqryjwC:
-    title: Motion Flow Matching for Human Motion Synthesis and Editing
-    year: '2023'
-    citations: 64
   EchdyZEAAAAJ:RYcK_YlVTxYC:
     title: Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning
       of Reasoning Models?
     year: '2026'
-    citations: 60
+    citations: 61
   EchdyZEAAAAJ:YOwf2qJgpHMC:
     title: 'Silco: Show a few images, localize the common object'
     year: '2019'
@@ -75,11 +75,11 @@ papers:
   EchdyZEAAAAJ:hMod-77fHWUC:
     title: 'TREAD: Token Routing for Efficient Architecture-agnostic Diffusion Training'
     year: '2025'
-    citations: 21
+    citations: 23
   EchdyZEAAAAJ:maZDTaKrznsC:
     title: Distillation of Diffusion Features for Semantic Correspondence
     year: '2024'
-    citations: 20
+    citations: 21
   EchdyZEAAAAJ:TQgYirikUcIC:
     title: Training Class-Imbalanced Diffusion Model Via Overlap Optimization
     year: '2024'
@@ -93,7 +93,7 @@ papers:
     title: 'ScribbleGen: Generative Data Augmentation Improves Scribble-supervised
       Semantic Segmentation'
     year: ''
-    citations: 16
+    citations: 18
   EchdyZEAAAAJ:k_IJM867U9cC:
     title: 'Retinex-Diffusion: On Controlling Illumination Conditions in Diffusion
       Models via Retinex Theory'
@@ -106,11 +106,11 @@ papers:
   EchdyZEAAAAJ:YFjsv_pBGBYC:
     title: 'MaskFlow: Discrete Flows For Flexible and Efficient Long Video Generation'
     year: '2025'
-    citations: 12
+    citations: 13
   EchdyZEAAAAJ:NMxIlDl6LWMC:
     title: Does VLM Classification Benefit from LLM Description Semantics?
     year: '2024'
-    citations: 12
+    citations: 13
   EchdyZEAAAAJ:qUcmZB5y_30C:
     title: Guided Diffusion from Self-Supervised Diffusion Features
     year: '2023'
@@ -131,7 +131,7 @@ papers:
   EchdyZEAAAAJ:pqnbT2bcN3wC:
     title: 'From State to Action: OODA-Tool for Reliable Multi-Turn Tool Use'
     year: '2026'
-    citations: 4
+    citations: 6
   EchdyZEAAAAJ:HoB7MX3m0LUC:
     title: Guiding Token-Sparse Diffusion Models
     year: '2026'
@@ -156,7 +156,7 @@ papers:
   EchdyZEAAAAJ:lSLTfruPkqcC:
     title: 'Purrception: Variational Flow Matching for Vector-Quantized Image Generation'
     year: '2026'
-    citations: 1
+    citations: 2
   EchdyZEAAAAJ:fPk4N6BV_jEC:
     title: 'AutoCache: Agent-Designed Caching for Image and Video Generation'
     year: '2026'

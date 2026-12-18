@@ -9,16 +9,16 @@
   "scholar_id": "EchdyZEAAAAJ",
   "source": "AUTHOR_PROFILE_PAGE",
   "name": "Vincent Tao Hu",
-  "citedby": 1866,
+  "citedby": 1897,
   "hindex": 19,
   "i10index": 26,
-  "updated": "2026-12-11T01:13:11+00:00",
+  "updated": "2026-12-18T14:45:12+00:00",
   "metadata": {
     "scholar_user_id": "EchdyZEAAAAJ",
     "author_name": "Vincent Tao Hu",
     "source_url": "https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en",
-    "last_updated": "2026-12-11",
-    "fetched_at": "2026-12-11T01:13:11+00:00",
+    "last_updated": "2026-12-18",
+    "fetched_at": "2026-12-18T14:45:12+00:00",
     "publication_count": 47
   },
   "publications": {
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:r0BpntZqJG4C",
-      "num_citations": 299,
+      "num_citations": 306,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9054506729148885957",
       "cites_id": [
         "9054506729148885957"
@@ -46,7 +46,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:Zph67rFs4hoC",
-      "num_citations": 279,
+      "num_citations": 283,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16304425416174390270,2644031823775158055",
       "cites_id": [
         "16304425416174390270",
@@ -62,7 +62,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:ns9cj8rnVeAC",
-      "num_citations": 212,
+      "num_citations": 217,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12856849555261662094",
       "cites_id": [
         "12856849555261662094"
@@ -92,7 +92,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:TFP_iSt0sucC",
-      "num_citations": 117,
+      "num_citations": 118,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6704818531139188408",
       "cites_id": [
         "6704818531139188408"
@@ -107,10 +107,26 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:R3hNpaxXUhUC",
-      "num_citations": 67,
+      "num_citations": 68,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10707988697092359063",
       "cites_id": [
         "10707988697092359063"
+      ]
+    },
+    "EchdyZEAAAAJ:-f6ydRqryjwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Motion Flow Matching for Human Motion Synthesis and Editing",
+        "pub_year": "2023"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:-f6ydRqryjwC",
+      "num_citations": 66,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13855327929026640841,14307390950258312127",
+      "cites_id": [
+        "13855327929026640841",
+        "14307390950258312127"
       ]
     },
     "EchdyZEAAAAJ:MXK_kJrjxJIC": {
@@ -128,22 +144,6 @@
         "16507642119898920462"
       ]
     },
-    "EchdyZEAAAAJ:-f6ydRqryjwC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Motion Flow Matching for Human Motion Synthesis and Editing",
-        "pub_year": "2023"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:-f6ydRqryjwC",
-      "num_citations": 64,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13855327929026640841,14307390950258312127",
-      "cites_id": [
-        "13855327929026640841",
-        "14307390950258312127"
-      ]
-    },
     "EchdyZEAAAAJ:RYcK_YlVTxYC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -153,7 +153,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:RYcK_YlVTxYC",
-      "num_citations": 60,
+      "num_citations": 61,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6960010864368524726",
       "cites_id": [
         "6960010864368524726"
@@ -259,7 +259,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:hMod-77fHWUC",
-      "num_citations": 21,
+      "num_citations": 23,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7597261566722056469",
       "cites_id": [
         "7597261566722056469"
@@ -274,7 +274,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:maZDTaKrznsC",
-      "num_citations": 20,
+      "num_citations": 21,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14964929940289486014",
       "cites_id": [
         "14964929940289486014"
@@ -319,7 +319,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:bEWYMUwI8FkC",
-      "num_citations": 16,
+      "num_citations": 18,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11448166131170943039",
       "cites_id": [
         "11448166131170943039"
@@ -364,7 +364,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:YFjsv_pBGBYC",
-      "num_citations": 12,
+      "num_citations": 13,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7370093149248257372",
       "cites_id": [
         "7370093149248257372"
@@ -379,7 +379,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:NMxIlDl6LWMC",
-      "num_citations": 12,
+      "num_citations": 13,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8397270184155906465",
       "cites_id": [
         "8397270184155906465"
@@ -454,7 +454,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:pqnbT2bcN3wC",
-      "num_citations": 4,
+      "num_citations": 6,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2017500604692770906",
       "cites_id": [
         "2017500604692770906"
@@ -545,7 +545,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:lSLTfruPkqcC",
-      "num_citations": 1,
+      "num_citations": 2,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2047553457603638123",
       "cites_id": [
         "2047553457603638123"
@@ -684,7 +684,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1810,
+  "citedby5y": 1841,
   "hindex5y": 19,
   "i10index5y": 25,
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=EchdyZEAAAAJ&citpid=10",
@@ -701,8 +701,8 @@
     "2021": 90,
     "2022": 110,
     "2023": 141,
-    "2024": 241,
-    "2025": 538,
-    "2026": 683
+    "2024": 240,
+    "2025": 524,
+    "2026": 728
   }
 }
