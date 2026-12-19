@@ -2,18 +2,18 @@ metadata:
   scholar_user_id: EchdyZEAAAAJ
   author_name: Vincent Tao Hu
   source_url: https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en
-  last_updated: '2026-12-18'
-  fetched_at: '2026-12-18T14:45:12+00:00'
+  last_updated: '2026-12-19'
+  fetched_at: '2026-12-19T13:54:01+00:00'
   publication_count: 47
 summary:
-  total_citations: 1897
+  total_citations: 1900
   h_index: 19
   i10_index: 26
 papers:
   EchdyZEAAAAJ:r0BpntZqJG4C:
     title: 'ZigMa: A DiT-style Zigzag Mamba Diffusion Model'
     year: '2024'
-    citations: 306
+    citations: 308
   EchdyZEAAAAJ:Zph67rFs4hoC:
     title: 'Pointmixup: Augmentation for point clouds'
     year: '2020'
@@ -79,7 +79,7 @@ papers:
   EchdyZEAAAAJ:maZDTaKrznsC:
     title: Distillation of Diffusion Features for Semantic Correspondence
     year: '2024'
-    citations: 21
+    citations: 22
   EchdyZEAAAAJ:TQgYirikUcIC:
     title: Training Class-Imbalanced Diffusion Model Via Overlap Optimization
     year: '2024'

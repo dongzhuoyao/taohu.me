@@ -9,16 +9,16 @@
   "scholar_id": "EchdyZEAAAAJ",
   "source": "AUTHOR_PROFILE_PAGE",
   "name": "Vincent Tao Hu",
-  "citedby": 1897,
+  "citedby": 1900,
   "hindex": 19,
   "i10index": 26,
-  "updated": "2026-12-18T14:45:12+00:00",
+  "updated": "2026-12-19T13:54:01+00:00",
   "metadata": {
     "scholar_user_id": "EchdyZEAAAAJ",
     "author_name": "Vincent Tao Hu",
     "source_url": "https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en",
-    "last_updated": "2026-12-18",
-    "fetched_at": "2026-12-18T14:45:12+00:00",
+    "last_updated": "2026-12-19",
+    "fetched_at": "2026-12-19T13:54:01+00:00",
     "publication_count": 47
   },
   "publications": {
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:r0BpntZqJG4C",
-      "num_citations": 306,
+      "num_citations": 308,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9054506729148885957",
       "cites_id": [
         "9054506729148885957"
@@ -274,7 +274,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:maZDTaKrznsC",
-      "num_citations": 21,
+      "num_citations": 22,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14964929940289486014",
       "cites_id": [
         "14964929940289486014"
@@ -684,7 +684,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1841,
+  "citedby5y": 1844,
   "hindex5y": 19,
   "i10index5y": 25,
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=EchdyZEAAAAJ&citpid=10",
@@ -703,6 +703,6 @@
     "2023": 141,
     "2024": 240,
     "2025": 524,
-    "2026": 728
+    "2026": 731
   }
 }
