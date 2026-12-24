@@ -2,11 +2,11 @@ metadata:
   scholar_user_id: EchdyZEAAAAJ
   author_name: Vincent Tao Hu
   source_url: https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en
-  last_updated: '2026-12-19'
-  fetched_at: '2026-12-19T13:54:01+00:00'
+  last_updated: '2026-12-24'
+  fetched_at: '2026-12-24T15:29:30+00:00'
   publication_count: 47
 summary:
-  total_citations: 1900
+  total_citations: 1907
   h_index: 19
   i10_index: 26
 papers:
@@ -17,11 +17,11 @@ papers:
   EchdyZEAAAAJ:Zph67rFs4hoC:
     title: 'Pointmixup: Augmentation for point clouds'
     year: '2020'
-    citations: 283
+    citations: 285
   EchdyZEAAAAJ:ns9cj8rnVeAC:
     title: 'DepthFM: Fast Generative Monocular Depth Estimation with Flow Matching'
     year: '2025'
-    citations: 217
+    citations: 218
   EchdyZEAAAAJ:Se3iqnhoufwC:
     title: Attention-based multi-context guiding for few-shot semantic segmentation
     year: '2019'
@@ -46,7 +46,7 @@ papers:
     title: Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning
       of Reasoning Models?
     year: '2026'
-    citations: 61
+    citations: 62
   EchdyZEAAAAJ:YOwf2qJgpHMC:
     title: 'Silco: Show a few images, localize the common object'
     year: '2019'
@@ -59,7 +59,7 @@ papers:
     title: Continuous, Subject-Specific Attribute Control in T2I Models by Identifying
       Semantic Directions
     year: '2025'
-    citations: 54
+    citations: 55
   EchdyZEAAAAJ:BqipwSGYUEgC:
     title: Boosting latent diffusion with flow matching
     year: '2024'
@@ -83,7 +83,7 @@ papers:
   EchdyZEAAAAJ:TQgYirikUcIC:
     title: Training Class-Imbalanced Diffusion Model Via Overlap Optimization
     year: '2024'
-    citations: 19
+    citations: 20
   EchdyZEAAAAJ:ULOm3_A8WrAC:
     title: Self-supervised Video Representation Learning with Cross-Stream Prototypical
       Contrasting
@@ -93,7 +93,7 @@ papers:
     title: 'ScribbleGen: Generative Data Augmentation Improves Scribble-supervised
       Semantic Segmentation'
     year: ''
-    citations: 18
+    citations: 19
   EchdyZEAAAAJ:k_IJM867U9cC:
     title: 'Retinex-Diffusion: On Controlling Illumination Conditions in Diffusion
       Models via Retinex Theory'

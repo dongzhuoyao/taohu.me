@@ -9,16 +9,16 @@
   "scholar_id": "EchdyZEAAAAJ",
   "source": "AUTHOR_PROFILE_PAGE",
   "name": "Vincent Tao Hu",
-  "citedby": 1900,
+  "citedby": 1907,
   "hindex": 19,
   "i10index": 26,
-  "updated": "2026-12-19T13:54:01+00:00",
+  "updated": "2026-12-24T15:29:30+00:00",
   "metadata": {
     "scholar_user_id": "EchdyZEAAAAJ",
     "author_name": "Vincent Tao Hu",
     "source_url": "https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en",
-    "last_updated": "2026-12-19",
-    "fetched_at": "2026-12-19T13:54:01+00:00",
+    "last_updated": "2026-12-24",
+    "fetched_at": "2026-12-24T15:29:30+00:00",
     "publication_count": 47
   },
   "publications": {
@@ -46,7 +46,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:Zph67rFs4hoC",
-      "num_citations": 283,
+      "num_citations": 285,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16304425416174390270,2644031823775158055",
       "cites_id": [
         "16304425416174390270",
@@ -62,7 +62,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:ns9cj8rnVeAC",
-      "num_citations": 217,
+      "num_citations": 218,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12856849555261662094",
       "cites_id": [
         "12856849555261662094"
@@ -153,7 +153,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:RYcK_YlVTxYC",
-      "num_citations": 61,
+      "num_citations": 62,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6960010864368524726",
       "cites_id": [
         "6960010864368524726"
@@ -198,7 +198,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:iH-uZ7U-co4C",
-      "num_citations": 54,
+      "num_citations": 55,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6218194303479165468",
       "cites_id": [
         "6218194303479165468"
@@ -289,7 +289,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:TQgYirikUcIC",
-      "num_citations": 19,
+      "num_citations": 20,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12805387733955800490",
       "cites_id": [
         "12805387733955800490"
@@ -319,7 +319,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:bEWYMUwI8FkC",
-      "num_citations": 18,
+      "num_citations": 19,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11448166131170943039",
       "cites_id": [
         "11448166131170943039"
@@ -684,7 +684,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1844,
+  "citedby5y": 1851,
   "hindex5y": 19,
   "i10index5y": 25,
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=EchdyZEAAAAJ&citpid=10",
@@ -698,11 +698,11 @@
   "cites_per_year": {
     "2019": 17,
     "2020": 33,
-    "2021": 90,
+    "2021": 91,
     "2022": 110,
     "2023": 141,
     "2024": 240,
-    "2025": 524,
-    "2026": 731
+    "2025": 525,
+    "2026": 735
   }
 }
