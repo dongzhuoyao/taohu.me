@@ -9,16 +9,16 @@
   "scholar_id": "EchdyZEAAAAJ",
   "source": "AUTHOR_PROFILE_PAGE",
   "name": "Vincent Tao Hu",
-  "citedby": 1907,
+  "citedby": 1925,
   "hindex": 19,
   "i10index": 26,
-  "updated": "2026-12-24T15:29:30+00:00",
+  "updated": "2026-12-30T15:50:41+00:00",
   "metadata": {
     "scholar_user_id": "EchdyZEAAAAJ",
     "author_name": "Vincent Tao Hu",
     "source_url": "https://scholar.google.com/citations?user=EchdyZEAAAAJ&hl=en",
-    "last_updated": "2026-12-24",
-    "fetched_at": "2026-12-24T15:29:30+00:00",
+    "last_updated": "2026-12-30",
+    "fetched_at": "2026-12-30T15:50:41+00:00",
     "publication_count": 47
   },
   "publications": {
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:r0BpntZqJG4C",
-      "num_citations": 308,
+      "num_citations": 310,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9054506729148885957",
       "cites_id": [
         "9054506729148885957"
@@ -62,7 +62,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:ns9cj8rnVeAC",
-      "num_citations": 218,
+      "num_citations": 224,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12856849555261662094",
       "cites_id": [
         "12856849555261662094"
@@ -92,7 +92,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:TFP_iSt0sucC",
-      "num_citations": 118,
+      "num_citations": 121,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6704818531139188408",
       "cites_id": [
         "6704818531139188408"
@@ -138,7 +138,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:MXK_kJrjxJIC",
-      "num_citations": 65,
+      "num_citations": 66,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16507642119898920462",
       "cites_id": [
         "16507642119898920462"
@@ -198,7 +198,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:iH-uZ7U-co4C",
-      "num_citations": 55,
+      "num_citations": 56,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6218194303479165468",
       "cites_id": [
         "6218194303479165468"
@@ -213,7 +213,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:BqipwSGYUEgC",
-      "num_citations": 53,
+      "num_citations": 54,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8844255090197822867,16464663438259035368",
       "cites_id": [
         "8844255090197822867",
@@ -229,7 +229,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:e5wmG9Sq2KIC",
-      "num_citations": 50,
+      "num_citations": 51,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15522119205512040101",
       "cites_id": [
         "15522119205512040101"
@@ -409,7 +409,7 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:J_g5lzvAfSwC",
-      "num_citations": 10,
+      "num_citations": 11,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9530351325746809749",
       "cites_id": [
         "9530351325746809749"
@@ -460,6 +460,21 @@
         "2017500604692770906"
       ]
     },
+    "EchdyZEAAAAJ:ZHo1McVdvXMC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Training-Free Hidden-State Refinement for Flow-Matching Image Generators",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:ZHo1McVdvXMC",
+      "num_citations": 4,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5187347977545684964",
+      "cites_id": [
+        "5187347977545684964"
+      ]
+    },
     "EchdyZEAAAAJ:HoB7MX3m0LUC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -506,21 +521,6 @@
         "12367848693659232602"
       ]
     },
-    "EchdyZEAAAAJ:ZHo1McVdvXMC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Training-Free Hidden-State Refinement for Flow-Matching Image Generators",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:ZHo1McVdvXMC",
-      "num_citations": 3,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5187347977545684964",
-      "cites_id": [
-        "5187347977545684964"
-      ]
-    },
     "EchdyZEAAAAJ:3s1wT3WcHBgC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -551,6 +551,21 @@
         "2047553457603638123"
       ]
     },
+    "EchdyZEAAAAJ:zA6iFVUQeVQC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Evolving Loop Programs: Discovering How Frozen Transformers Should Loop",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "EchdyZEAAAAJ:zA6iFVUQeVQC",
+      "num_citations": 1,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11824567829046557981",
+      "cites_id": [
+        "11824567829046557981"
+      ]
+    },
     "EchdyZEAAAAJ:fPk4N6BV_jEC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -571,17 +586,6 @@
       },
       "filled": false,
       "author_pub_id": "EchdyZEAAAAJ:u_35RYKgDlwC",
-      "num_citations": 0
-    },
-    "EchdyZEAAAAJ:zA6iFVUQeVQC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Evolving Loop Programs: Discovering How Frozen Transformers Should Loop",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "EchdyZEAAAAJ:zA6iFVUQeVQC",
       "num_citations": 0
     },
     "EchdyZEAAAAJ:SeFeTyx0c_EC": {
@@ -684,7 +688,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 1851,
+  "citedby5y": 1868,
   "hindex5y": 19,
   "i10index5y": 25,
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=EchdyZEAAAAJ&citpid=10",
@@ -702,7 +706,7 @@
     "2022": 110,
     "2023": 141,
     "2024": 240,
-    "2025": 525,
-    "2026": 735
+    "2025": 526,
+    "2026": 745
   }
 }
